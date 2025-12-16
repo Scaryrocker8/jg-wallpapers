@@ -1,4 +1,4 @@
-![title]("4k-full-screen-hd-wallpaper.jpg")
+![title](wallpaper/4k-full-screen-hd-wallpaper.jpg)
 
 # JG Wallpapers - My personal wallpaper collection
 
